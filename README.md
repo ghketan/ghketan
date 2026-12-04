@@ -48,9 +48,6 @@ I learn primarily by building systems from scratch and working through the parts
   <a href="https://edwise-backend-wc1l.onrender.com/docs">
     <img src="https://img.shields.io/badge/API_Docs-Swagger_UI-1F2937?style=flat-square&logo=fastapi&logoColor=2DD4BF" alt="Edwise Swagger Docs" />
   </a>
-  <a href="https://github.com/ghketan/Edwise">
-    <img src="https://img.shields.io/badge/Repository-ghketan%2FEdwise-0D1117?style=flat-square&logo=github&logoColor=white" alt="Edwise Repository" />
-  </a>
 </p>
 
 An educational management and predictive analytics platform built for real-time academic tracking, responsible machine learning estimates, and institutional oversight, tuned to run within 512 MB container limits (~223 MB peak RSS).
@@ -69,9 +66,6 @@ An educational management and predictive analytics platform built for real-time 
 <p>
   <a href="https://upchar-ai-beta.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-upchar--ai--beta.vercel.app-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="UpcharAI Live Demo" />
-  </a>
-  <a href="https://github.com/ghketan/UpcharAI">
-    <img src="https://img.shields.io/badge/Repository-ghketan%2FUpcharAI-0D1117?style=flat-square&logo=github&logoColor=white" alt="UpcharAI Repository" />
   </a>
 </p>
 
