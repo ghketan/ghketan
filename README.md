@@ -129,23 +129,4 @@ I prefer systems whose behaviour can be explained and verified rather than assum
 
 Right now, I care more about becoming a stronger engineer than accumulating frameworks: reading documentation carefully, debugging thoroughly, writing maintainable code, and taking on progressively harder problems.
 
----
-
-## Connect
-
-<p>
-  <a href="https://github.com/ghketan">
-    <img src="https://img.shields.io/badge/GitHub-ghketan-0D1117?style=flat-square&logo=github&logoColor=2DD4BF" alt="GitHub" />
-  </a>
-  <!-- Uncomment and add your links whenever ready:
-  <a href="https://linkedin.com/in/YOUR-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=flat-square&logoColor=2DD4BF" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR-EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-0D1117?style=flat-square&logo=gmail&logoColor=2DD4BF" alt="Email" />
-  </a>
-  <a href="https://x.com/YOUR-HANDLE">
-    <img src="https://img.shields.io/badge/X-Follow-0D1117?style=flat-square&logo=x&logoColor=2DD4BF" alt="X" />
-  </a>
-  -->
 </p>
