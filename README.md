@@ -96,10 +96,10 @@ An early-stage project around mapping skill gaps and structured learning paths f
 
 | Layer | Technologies | Applied In |
 | :--- | :--- | :--- |
-| **Languages** | `Python` · `C++` · `TypeScript` · `JavaScript` · `SQL` | Backend services, DSA & problem solving, typed web clients, relational queries |
+| **Languages** | `Python` · `C++` · `JavaScript` · `SQL` | Backend services, DSA & problem solving, typed web clients, relational queries |
 | **Backend & Testing** | `FastAPI` · `SQLAlchemy` · `Pytest` | REST APIs, JWT auth, RBAC/BOLA scoping, audit trails, automated test suites |
 | **Data & ML** | `PostgreSQL` · `SQLite` · `Scikit-Learn` | Relational schema design, offline-first persistence, tabular modelling & evaluation |
-| **Frontend** | `React` · `Vite` · `Tailwind CSS` | Role-based web interfaces, dashboards, and interactive data workflows |
+| **Frontend** | `React` · `Vite` · `Tailwind CSS` · `TypeScript` | Role-based web interfaces, dashboards, and interactive data workflows |
 | **Infrastructure & Tools** | `Docker` · `Git` · `GitHub` · `Cloudflare Pages` · `Vercel` · `Render` | Containerised deployments, memory-constrained runtime tuning, version control |
 
 ---
